@@ -15,7 +15,6 @@ import ScrollToTop from "./components/ScrollToTop.jsx";
 import "./index.css";
 
 import { CustomCursor } from "./components/ui/CustomCursor";
-import { PeekingRobot } from "./components/ui/PeekingRobot";
 import Preloader from "./components/ui/Preloader";
 
 export default function App() {
@@ -42,7 +41,6 @@ export default function App() {
           </Routes>
         </main>
 
-        <PeekingRobot />
         <Footer />
       </div>
     </Router>
