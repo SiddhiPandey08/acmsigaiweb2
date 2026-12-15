@@ -100,7 +100,6 @@ export default function Preloader({ onComplete }) {
           </div>
 
           <div className="loader-label">
-            <span>SYSTEM INITIALIZATION</span>
             <span>TCET / ACM / SIGAI</span>
           </div>
         </div>

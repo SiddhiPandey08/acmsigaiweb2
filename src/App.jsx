@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 import { Navbar } from "./components/layouts/Navbar";
@@ -14,7 +14,6 @@ import ScrollToTop from "./components/ScrollToTop.jsx";
 
 import "./index.css";
 
-import { CustomCursor } from "./components/ui/CustomCursor";
 import Preloader from "./components/ui/Preloader";
 
 export default function App() {

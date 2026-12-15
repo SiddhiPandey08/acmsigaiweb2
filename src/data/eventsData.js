@@ -1,6 +1,13 @@
 // Comprehensive, verified ACM SIGAI events dataset
 // Reconciled directly against official annual reports (2023-24, 2024-25, 2025-26, 2026-27)
 
+import zephyr2026Img1 from "../assets/new_carasoual/img7.JPG";
+import zephyr2026Img2 from "../assets/new_carasoual/img9.JPG";
+import zephyr2026Img3 from "../assets/new_carasoual/img13.JPG";
+import zephyr2026Img4 from "../assets/new_carasoual/img14.JPG";
+import zephyr2026Img5 from "../assets/new_carasoual/img22.JPG";
+import zephyr2026Img6 from "../assets/new_carasoual/image.png";
+
 export const eventsData = [
   {
     id: 301,
@@ -106,8 +113,6 @@ export const eventsData = [
       "/event_images/crimeLab1-2026.JPG",
       "/event_images/crimeLab-2026.JPG",
       "/event_images/crimeL.HEIC",
-
-
     ],
     registrationLink: null,
     source: "Report 2026-27",
@@ -186,8 +191,10 @@ export const eventsData = [
       "3rd Place – Rajib Das",
     ],
     image: "/event_images/techno.jpeg",
-    gallery: ["/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0006.webp",
-      "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0008.webp",],
+    gallery: [
+      "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0006.webp",
+      "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0008.webp",
+    ],
     registrationLink: null,
     source: "Report 2026-27",
     featured: true,
@@ -307,8 +314,8 @@ export const eventsData = [
         role: "Secretary, ACM SIGAI TCET",
       },
       {
-        name: "Mr. Preet Jain",
-        role: "Joint Event Manager, ACM SIGAI TCET",
+        name: "Ms. Riya Yadav",
+        role: "Event Manager, ACM SIGAI TCET",
       },
     ],
     collaborators: [],
@@ -357,10 +364,7 @@ export const eventsData = [
         role: "Event Organization & Management",
       },
     ],
-    collaborators: [
-      "ASCE TCET",
-      "OWASP TCET",
-    ],
+    collaborators: ["ASCE TCET", "OWASP TCET"],
     highlights: [
       "Box Cricket: High-energy box arena cricket tournament organized in collaboration with ASCE & OWASP",
       "Mystery Maze: 4-player labyrinth escape room adventure featuring 5 challenging puzzle stages",
@@ -413,59 +417,19 @@ export const eventsData = [
     participants: "300+ Students (Across Departments)",
     winners: [],
     image: "/event_images/zephyr2026.png",
-    gallery: ["/event_images/zephyr2026.png"],
+    gallery: [
+      zephyr2026Img1,
+      zephyr2026Img6,
+      zephyr2026Img2,
+      zephyr2026Img3,
+      zephyr2026Img4,
+      zephyr2026Img5,
+    ],
     registrationLink: null,
     source: "Zephyr 2026 (zephyr-tech.in/events)",
     featured: true,
   },
 
-  {
-    id: 101,
-    slug: "local-iv-tcs-olympus-2025",
-    title: "Local Industrial Visit at Tata Consultancy Services Olympus",
-    date: "12th September 2025",
-    academicYear: "2025-26",
-    type: "Industrial Visit",
-    status: "Completed",
-    shortDescription:
-      "Industrial visit to TCS Olympus offering students exposure to AI applications, career paths, and the TCS-TCET Center of Excellence.",
-    description:
-      "The AI&ML Department of TCET organized an industrial visit to TCS Olympus to provide students with exposure to real-world applications of AI, Generative AI, and Agentic AI and insights into industry practices and career opportunities. Time: 2:00 PM – 5:00 PM. Outcome: The visit bridged academic learning with industry practices, giving students valuable exposure to AI applications, professional career pathways, corporate innovation, and industry expectations.",
-    venue:
-      "Tata Consultancy Services (TCS) Olympus, Hiranandani Estate, Thane West",
-    mode: "Offline",
-    speakers: [
-      "Ms. Sneha Wadekar – Regional Head, Academic Alliances, TCS",
-      "Mr. Amit Batra – PACE Team, TCS",
-      "Mr. Rishi Arya – TCS",
-    ],
-    organizers: [
-      {
-        name: "Dr. Shiwani Gupta",
-        role: "HOD, AI&ML",
-      },
-      {
-        name: "Dr. Vivek R. Bhartiya",
-        role: "Professor, AI&ML",
-      },
-    ],
-    collaborators: [],
-    highlights: [
-      "Insights into AI, Generative AI & Agentic AI",
-      "Understanding TCS career pathways and continuous learning",
-      "Exposure to corporate culture and industry practices",
-      "Introduction to the TCS–TCET Center of Excellence",
-      "Guidance and encouragement for TCS CodeVita",
-      "Interactive sessions with TCS professionals",
-    ],
-    participants: "37 AI&ML Students",
-    winners: [],
-    image: null,
-    gallery: [],
-    registrationLink: null,
-    source: "Report 2025-26",
-    featured: false,
-  },
   {
     id: 102,
     slug: "technologia-2025",
@@ -721,9 +685,7 @@ export const eventsData = [
     participants: null,
     winners: [],
     image: "/event_images/Innovgenius.webp",
-    gallery: [
-      "/assests/new_highlights/Innovgenius/innovgenius_1.webp",
-    ],
+    gallery: ["/assests/new_highlights/Innovgenius/innovgenius_1.webp"],
     registrationLink: null,
     source: "Report 2025-26",
     featured: true,
@@ -911,47 +873,7 @@ export const eventsData = [
     source: "Activity Calendar 2025-26 (Odd Sem)",
     featured: false,
   },
-  {
-    id: 113,
-    slug: "higher-studies-seminar-2025",
-    title: "Higher Studies Seminar",
-    date: "8th September 2025",
-    semester: "ODD",
-    academicYear: "2025-26",
-    type: "Seminar",
-    status: "Completed",
-    shortDescription:
-      "An offline seminar guiding ST, TT, and BT students on higher studies pathways and opportunities.",
-    description:
-      "An offline Higher Studies Seminar organized by the TCET-ACM SIGAI Students' Chapter for ST, TT, and BT students, mapped to AICTE activity point 9 (Setting of the Information Imparting).",
-    venue: null,
-    mode: "Offline",
-    speakers: [],
-    organizers: [
-      {
-        name: "Dr. Shiwani Gupta",
-        role: "HOD, AI&ML",
-      },
-      {
-        name: "Ms. Pranjali Sankhe",
-        role: "ACM SIGAI Faculty-Incharge, Assistant Professor AI&ML",
-      },
-    ],
-    collaborators: [],
-    highlights: [
-      "AICTE Activity Mapping: 9. Setting of the Information Imparting",
-      "Target Audience: ST, TT, BT",
-    ],
-    participants: "ST, TT, BT Students",
-    winners: [],
-    image: "",
-    gallery: [
 
-    ],
-    registrationLink: null,
-    source: "Activity Calendar 2025-26 (Odd Sem)",
-    featured: false,
-  },
   {
     id: 114,
     slug: "zephyr-2025",
@@ -1030,131 +952,10 @@ export const eventsData = [
     participants: null,
     winners: [],
     image: "/assests/new_highlights/Multicon/img1.webp",
-    gallery: ["/assests/new_highlights/Multicon/img1.webp", "/event_images/multicon1.png",],
-    registrationLink: null,
-    source: "Activity Calendar 2025-26 (Even Sem)",
-    featured: false,
-  },
-  {
-    id: 116,
-    slug: "handson-workshop-even-2026",
-    title: "Handson Workshop",
-    date: "7th March 2026",
-    semester: "EVEN",
-    academicYear: "2025-26",
-    type: "Workshop",
-    status: "Completed",
-    shortDescription:
-      "A 2-hour hands-on workshop focused on leadership and professional skills development.",
-    description:
-      "A 2-hour Hands-on Workshop organized by the TCET-ACM SIGAI Students' Chapter on 7th March 2026 under the Leadership & Professional Skills activity head.",
-    venue: null,
-    mode: "Offline",
-    speakers: [],
-    organizers: [
-      {
-        name: "Dr. Shiwani Gupta",
-        role: "Faculty Sponsor ACM SIGAI, HOD AI&ML",
-      },
-      {
-        name: "Ms. Pranjali Sankhe",
-        role: "Faculty In-charge, AI&ML",
-      },
+    gallery: [
+      "/assests/new_highlights/Multicon/img1.webp",
+      "/event_images/multicon1.png",
     ],
-    collaborators: [],
-    highlights: [
-      "Activity Head: Leadership & Professional Skills",
-      "Duration: 2 Hours",
-      "PO Mapping: 9, 11",
-      "Core Values Developed: Integrity, Spirit",
-    ],
-    participants: null,
-    winners: [],
-    image: null,
-    gallery: [],
-    registrationLink: null,
-    source: "Activity Calendar 2025-26 (Even Sem)",
-    featured: false,
-  },
-  {
-    id: 117,
-    slug: "local-industrial-visit-even-2026",
-    title: "Local Industrial Visit",
-    date: "21st March 2026",
-    semester: "EVEN",
-    academicYear: "2025-26",
-    type: "Industrial Visit",
-    status: "Completed",
-    shortDescription:
-      "A 6-hour local industrial visit organized to build leadership, professional skills, and industry exposure.",
-    description:
-      "A 6-hour Local Industrial Visit organized by the TCET-ACM SIGAI Students' Chapter on 21st March 2026 under the Leadership & Professional Skills activity head.",
-    venue: null,
-    mode: "Offline",
-    speakers: [],
-    organizers: [
-      {
-        name: "Dr. Shiwani Gupta",
-        role: "Faculty Sponsor ACM SIGAI, HOD AI&ML",
-      },
-      {
-        name: "Ms. Pranjali Sankhe",
-        role: "Faculty In-charge, AI&ML",
-      },
-    ],
-    collaborators: [],
-    highlights: [
-      "Activity Head: Leadership & Professional Skills",
-      "Duration: 6 Hours",
-      "PO Mapping: 6, 9, 11",
-      "Core Values Developed: Integrity, Spirit, Respect",
-    ],
-    participants: null,
-    winners: [],
-    image: null,
-    gallery: [],
-    registrationLink: null,
-    source: "Activity Calendar 2025-26 (Even Sem)",
-    featured: false,
-  },
-  {
-    id: 118,
-    slug: "technical-workshop-ai-i40-tools-2026",
-    title:
-      "Technical workshop on AI and I4.0 Tools for Innovators and Entrepreneurs",
-    date: "9th – 11th April 2026",
-    semester: "EVEN",
-    academicYear: "2025-26",
-    type: "Workshop",
-    status: "Completed",
-    shortDescription:
-      "A 6-hour technical workshop on AI and Industry 4.0 tools designed for innovators and aspiring entrepreneurs.",
-    description:
-      "A 6-hour Technical workshop on AI and I4.0 Tools for Innovators and Entrepreneurs organized by the TCET-ACM SIGAI Students' Chapter from 9th to 11th April 2026 under the Technology & Innovation activity head.",
-    venue: null,
-    mode: "Offline",
-    speakers: [],
-    organizers: [
-      {
-        name: "Dr. Shiwani Gupta",
-        role: "Faculty Sponsor ACM SIGAI, HOD AI&ML",
-      },
-      {
-        name: "Ms. Pranjali Sankhe",
-        role: "Faculty In-charge, AI&ML",
-      },
-    ],
-    collaborators: [],
-    highlights: [
-      "Activity Head: Technology & Innovation",
-      "Duration: 6 Hours",
-      "PO Mapping: 2, 5",
-      "Core Values Developed: Innovation, Spirit",
-    ],
-    participants: null,
-    winners: [],
-    image: null,
-    gallery: [],
     registrationLink: null,
     source: "Activity Calendar 2025-26 (Even Sem)",
     featured: false,
@@ -1449,46 +1250,6 @@ export const eventsData = [
       "Q&A session on student skill prerequisites and industry internship roles",
     ],
     participants: "42",
-    winners: [],
-    image: null,
-    gallery: [],
-    registrationLink: "",
-    source: "Report 2023-24",
-    featured: false,
-  },
-  {
-    id: 209,
-    slug: "workshop-ipr-startups-2023",
-    title:
-      "National Level Workshop on Intellectual Property Rights (IPR) and IP Management for Startups",
-    date: "4th August 2023",
-    academicYear: "2023-24",
-    type: "Workshop",
-    status: "Completed",
-    shortDescription:
-      "National-level workshop on patents, copyright laws, trademark protection, and IP monetization for startups.",
-    description:
-      "TCET ACM-SIGAI hosted a National Level Workshop on 'Intellectual Property Rights and IP Management for Startups' featuring keynote expert Dr. Parikshit Mahalle. The session educated students and faculty on patent drafting, filing procedures, trademark protections, and managing intellectual property portfolios for technology startups and academic innovations.",
-    venue: "Zoom Platform (Online)",
-    mode: "Online",
-    speakers: ["Dr. Parikshit Mahalle (Senior Academician & IPR Expert)"],
-    organizers: [
-      {
-        name: "Dr. Shiwani Gupta",
-        role: "Faculty Sponsor",
-      },
-      {
-        name: "TCET ACM SIGAI",
-        role: "Organizer",
-      },
-    ],
-    collaborators: [],
-    highlights: [
-      "Patent drafting guidelines, prior art search, and filing timelines",
-      "Commercialization and licensing strategies for tech startup innovations",
-      "Overview of copyright and software intellectual property laws",
-    ],
-    participants: "115",
     winners: [],
     image: null,
     gallery: [],

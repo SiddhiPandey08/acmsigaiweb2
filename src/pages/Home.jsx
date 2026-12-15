@@ -1,6 +1,30 @@
 import React, { useState, useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { BlogCharm } from "../components/ui/BlogCharm";
+import carouselImg1 from "../assets/new_carasoual/img1.JPG";
+import carouselImg2 from "../assets/new_carasoual/img2.JPG";
+import carouselImg3 from "../assets/new_carasoual/img3.JPG";
+import carouselImg4 from "../assets/new_carasoual/img4.JPG";
+import carouselImg5 from "../assets/new_carasoual/image.png";
+import carouselImg6 from "../assets/new_carasoual/img6.JPG";
+import carouselImg7 from "../assets/new_carasoual/img7.JPG";
+import carouselImg8 from "../assets/new_carasoual/img8.JPG";
+import carouselImg9 from "../assets/new_carasoual/img9.JPG";
+import carouselImg10 from "../assets/new_carasoual/img10.JPG";
+import carouselImg11 from "../assets/new_carasoual/img11.JPG";
+import carouselImg12 from "../assets/new_carasoual/img12.JPG";
+import carouselImg13 from "../assets/new_carasoual/img13.JPG";
+import carouselImg14 from "../assets/new_carasoual/img14.JPG";
+import carouselImg15 from "../assets/new_carasoual/img15.JPG";
+import carouselImg17 from "../assets/new_carasoual/img17.JPG";
+import carouselImg18 from "../assets/new_carasoual/img18.JPG";
+import carouselImg19 from "../assets/new_carasoual/img19.JPG";
+import carouselImg20 from "../assets/new_carasoual/img20.JPG";
+import carouselImg21 from "../assets/new_carasoual/img21.JPG";
+import carouselImg22 from "../assets/new_carasoual/img22.JPG";
+import carouselImg23 from "../assets/new_carasoual/img23.JPG";
+import carouselImg24 from "../assets/new_carasoual/img24.JPG";
+import carouselImg25 from "../assets/new_carasoual/img25.JPG";
 import {
   Sparkles,
   ArrowRight,
@@ -110,8 +134,9 @@ const PillButton = ({
 }) => (
   <Link
     to={to}
-    className={`group inline-flex items-center gap-2 ${solid ? color : "bg-white hover:bg-slate-100"
-      } ${textClass} font-black uppercase text-sm px-7 py-3.5 border-3 border-black rounded-full btn-brutal-press`}
+    className={`group inline-flex items-center gap-2 ${
+      solid ? color : "bg-white hover:bg-slate-100"
+    } ${textClass} font-black uppercase text-sm px-7 py-3.5 border-3 border-black rounded-full btn-brutal-press`}
   >
     {children}
     <ArrowRight
@@ -289,26 +314,32 @@ function useTypewriterCycle(
 
 /* ================= EVENT HIGHLIGHTS CAROUSEL ================= */
 const HOME_CAROUSEL_IMAGES = [
-  "/assests/event_2.webp",
-  "/assests/event_5.webp",
-  "/assests/event_7.webp",
-  "/assests/event_8.webp",
-  "/assests/event_10.webp",
-  "/assests/event_11.webp",
-  "/assests/event_12.webp",
-  "/assests/event_14.webp",
-  "/event_images/multicon1.png",
-  "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0002.webp",
-  "/assests/new_highlights/AI Crime Lab/IMG_1376.webp",
-  "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0006.webp",
-  "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0008.webp",
-  "/assests/new_highlights/Zephyr 2025/zephyr_2025_1.webp",
-  "/assests/new_highlights/Zephyr 2025/zephyr_2025_2.webp",
-  "/assests/new_highlights/Zephyr 2025/zephyr_2025_3.webp",
+  carouselImg5,
+  carouselImg12,
+  carouselImg1,
+  carouselImg2,
+  carouselImg21,
+  carouselImg4,
+  carouselImg14,
+  carouselImg7,
+  carouselImg6,
+  carouselImg9,
 
+  carouselImg11,
 
-
-  "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0007.webp",
+  carouselImg13,
+  carouselImg22,
+  carouselImg15,
+  carouselImg17,
+  carouselImg18,
+  carouselImg25,
+  carouselImg20,
+  carouselImg8,
+  carouselImg19,
+  carouselImg23,
+  carouselImg3,
+  carouselImg24,
+  carouselImg10,
 ];
 
 function HighlightsCarousel() {
@@ -328,7 +359,7 @@ function HighlightsCarousel() {
       `}</style>
       <div className="absolute top-0 left-4 sm:left-6 md:left-12 -translate-y-1/2 z-20">
         <span className="bg-retroOrange text-black border-2 border-black px-4 sm:px-6 py-1 sm:py-1.5 font-black text-xs sm:text-sm uppercase tracking-widest shadow-brutal-sm -rotate-3 inline-block">
-          ★ Event Highlights ★
+          ★ ACM SIGAI Memory Lane ★
         </span>
       </div>
 
@@ -409,10 +440,11 @@ export default function Home() {
                 return (
                   <div
                     key={idx}
-                    className={`absolute ${item.pos} transition-all duration-500 cubic-bezier(0.34, 1.56, 0.64, 1) pointer-events-auto ${isHeroHovered
+                    className={`absolute ${item.pos} transition-all duration-500 cubic-bezier(0.34, 1.56, 0.64, 1) pointer-events-auto ${
+                      isHeroHovered
                         ? `opacity-100 ${item.transformHover}`
                         : "opacity-0 scale-50 translate-x-0 translate-y-0"
-                      }`}
+                    }`}
                     style={{
                       transitionDelay: isHeroHovered ? `${idx * 25}ms` : "0ms",
                     }}

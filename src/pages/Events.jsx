@@ -4,6 +4,30 @@ import { eventsData } from "../data/eventsData";
 import { SectionHeader } from "../components/ui/SectionHeader";
 import SemesterChapter from "../components/ui/SemesterIllustration";
 import { motion, useScroll, useTransform } from "framer-motion";
+import carouselImg1 from "../assets/new_carasoual/img1.JPG";
+import carouselImg2 from "../assets/new_carasoual/img2.JPG";
+import carouselImg3 from "../assets/new_carasoual/img3.JPG";
+import carouselImg4 from "../assets/new_carasoual/img4.JPG";
+import carouselImg5 from "../assets/new_carasoual/image.png";
+import carouselImg6 from "../assets/new_carasoual/img6.JPG";
+import carouselImg7 from "../assets/new_carasoual/img7.JPG";
+import carouselImg8 from "../assets/new_carasoual/img8.JPG";
+import carouselImg9 from "../assets/new_carasoual/img9.JPG";
+import carouselImg10 from "../assets/new_carasoual/img10.JPG";
+import carouselImg11 from "../assets/new_carasoual/img11.JPG";
+import carouselImg12 from "../assets/new_carasoual/img12.JPG";
+import carouselImg13 from "../assets/new_carasoual/img13.JPG";
+import carouselImg14 from "../assets/new_carasoual/img14.JPG";
+import carouselImg15 from "../assets/new_carasoual/img15.JPG";
+import carouselImg17 from "../assets/new_carasoual/img17.JPG";
+import carouselImg18 from "../assets/new_carasoual/img18.JPG";
+import carouselImg19 from "../assets/new_carasoual/img19.JPG";
+import carouselImg20 from "../assets/new_carasoual/img20.JPG";
+import carouselImg21 from "../assets/new_carasoual/img21.JPG";
+import carouselImg22 from "../assets/new_carasoual/img22.JPG";
+import carouselImg23 from "../assets/new_carasoual/img23.JPG";
+import carouselImg24 from "../assets/new_carasoual/img24.JPG";
+import carouselImg25 from "../assets/new_carasoual/img25.JPG";
 
 const TYPE_COLORS = {
   Event: "bg-retroOrange",
@@ -143,10 +167,11 @@ function EventCard({ event, isActive, selectedAcademicYear }) {
       >
         <div
           data-id={event.eventId}
-          className={`event-card relative bg-white border-[3px] border-black rounded-3xl overflow-hidden transition-all duration-300 group ${isActive
-            ? "shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] -translate-y-0.5"
-            : "shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)]"
-            }`}
+          className={`event-card relative bg-white border-[3px] border-black rounded-3xl overflow-hidden transition-all duration-300 group ${
+            isActive
+              ? "shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] -translate-y-0.5"
+              : "shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)]"
+          }`}
         >
           {/* Subtle paper grid pattern */}
           <div className="absolute inset-0 bg-paper-grid opacity-20 pointer-events-none" />
@@ -260,26 +285,33 @@ function EventCard({ event, isActive, selectedAcademicYear }) {
 }
 
 const CAROUSEL_IMAGES = [
-  "/assests/event_2.webp",
-  "/assests/event_5.webp",
-  "/assests/event_7.webp",
-  "/assests/event_8.webp",
-  "/assests/event_10.webp",
-  "/assests/event_11.webp",
-  "/assests/event_12.webp",
-  "/assests/event_14.webp",
-  "/event_images/multicon1.png",
-  "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0002.webp",
-  "/assests/new_highlights/AI Crime Lab/IMG_1376.webp",
-  "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0006.webp",
-  "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0008.webp",
-  "/assests/new_highlights/Zephyr 2025/zephyr_2025_1.webp",
-  "/assests/new_highlights/Zephyr 2025/zephyr_2025_2.webp",
-  "/assests/new_highlights/Zephyr 2025/zephyr_2025_3.webp",
+  carouselImg5,
+  carouselImg12,
+  carouselImg1,
+  carouselImg2,
+  carouselImg21,
+  carouselImg4,
+  carouselImg14,
+  carouselImg7,
 
+  carouselImg6,
+  carouselImg9,
 
+  carouselImg11,
 
-  "/assests/new_highlights/Technologia 2.0/IMG-20260818-WA0007.webp",
+  carouselImg13,
+  carouselImg22,
+  carouselImg15,
+  carouselImg17,
+  carouselImg18,
+  carouselImg25,
+  carouselImg20,
+  carouselImg8,
+  carouselImg19,
+  carouselImg23,
+  carouselImg3,
+  carouselImg24,
+  carouselImg10,
 ];
 
 function ImageCarousel() {
@@ -300,7 +332,7 @@ function ImageCarousel() {
       {/* Decorative Label */}
       <div className="absolute top-0 left-6 md:left-12 -translate-y-1/2 z-20">
         <span className="bg-retroOrange text-black border-[2px] border-black px-6 py-1.5 font-black text-sm uppercase tracking-widest shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] -rotate-3 inline-block">
-          ★ ACM SIGAI Memory Lane ★
+          ★ Event Highlights ★
         </span>
       </div>
 
@@ -339,10 +371,11 @@ function MonthMarker({ month, isActive }) {
       {/* Timeline Marker Node for MONTH */}
       <div className="absolute top-1.5 -left-[44px] md:-left-[68px] lg:-left-[84px] z-10 flex items-center justify-center w-6 h-6 pointer-events-none">
         <motion.div
-          className={`rounded-full transition-all duration-300 ${isActive
-            ? "w-2.5 h-2.5 border-[2px] border-black bg-retroOrange shadow-[1.5px_1.5px_0px_0px_rgba(0,0,0,1)] scale-125"
-            : "w-1.5 h-1.5 border-[1.5px] border-black/30 bg-white"
-            }`}
+          className={`rounded-full transition-all duration-300 ${
+            isActive
+              ? "w-2.5 h-2.5 border-[2px] border-black bg-retroOrange shadow-[1.5px_1.5px_0px_0px_rgba(0,0,0,1)] scale-125"
+              : "w-1.5 h-1.5 border-[1.5px] border-black/30 bg-white"
+          }`}
         />
       </div>
 
@@ -355,10 +388,11 @@ function MonthMarker({ month, isActive }) {
         transition={{ duration: 0.3 }}
       >
         <div
-          className={`text-[11px] font-bold px-3 py-1 border-[1.5px] border-black rounded-md uppercase tracking-widest transition-all duration-300 ${isActive
-            ? "bg-white text-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] -rotate-1"
-            : "bg-white text-black/50 border-black/20 shadow-none"
-            }`}
+          className={`text-[11px] font-bold px-3 py-1 border-[1.5px] border-black rounded-md uppercase tracking-widest transition-all duration-300 ${
+            isActive
+              ? "bg-white text-black shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] -rotate-1"
+              : "bg-white text-black/50 border-black/20 shadow-none"
+          }`}
         >
           {month}
         </div>
@@ -546,7 +580,7 @@ export default function Events() {
 
           const dist = Math.sqrt(
             Math.pow(cardCenterY - centerY, 2) +
-            Math.pow(cardCenterX - centerX, 2),
+              Math.pow(cardCenterX - centerX, 2),
           );
 
           if (dist < minDistance) {
@@ -598,10 +632,11 @@ export default function Events() {
                 <button
                   key={ay.value}
                   onClick={() => handleYearChange(ay.value)}
-                  className={`px-4 sm:px-5 py-2 text-xs sm:text-sm font-black uppercase tracking-wider rounded-xl border-[2px] border-black transition-all duration-200 cursor-pointer ${isSelected
-                    ? "bg-retroOrange text-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] -translate-x-[1px] -translate-y-[1px]"
-                    : "bg-[#fdfbf7] text-black/70 hover:text-black hover:bg-black/5 shadow-[1.5px_1.5px_0px_0px_rgba(0,0,0,0.3)] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-[0.5px]"
-                    }`}
+                  className={`px-4 sm:px-5 py-2 text-xs sm:text-sm font-black uppercase tracking-wider rounded-xl border-[2px] border-black transition-all duration-200 cursor-pointer ${
+                    isSelected
+                      ? "bg-retroOrange text-black shadow-[3px_3px_0px_0px_rgba(0,0,0,1)] -translate-x-[1px] -translate-y-[1px]"
+                      : "bg-[#fdfbf7] text-black/70 hover:text-black hover:bg-black/5 shadow-[1.5px_1.5px_0px_0px_rgba(0,0,0,0.3)] hover:shadow-[2px_2px_0px_0px_rgba(0,0,0,1)] hover:-translate-y-[0.5px]"
+                  }`}
                 >
                   {ay.label}
                 </button>
@@ -628,10 +663,7 @@ export default function Events() {
             {eventsStructure.map((acYearData) => (
               <div key={acYearData.academicYear} className="relative">
                 {acYearData.semesters.map((sem) => (
-                  <div
-                    key={sem.semester}
-                    className="mb-24 relative last:mb-0"
-                  >
+                  <div key={sem.semester} className="mb-24 relative last:mb-0">
                     {/* Timeline Marker for Semester Chapter */}
                     <div className="absolute top-10 -left-[36px] md:-left-[44px] lg:-left-[60px] z-10 flex items-center justify-center w-6 h-6">
                       <motion.div className="rounded-full transition-all duration-300 w-4 h-4 border-[2.5px] border-black bg-white shadow-[2px_2px_0px_0px_rgba(0,0,0,1)]" />
